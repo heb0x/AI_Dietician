@@ -12,6 +12,33 @@ Personalized Profile: Dynamic calorie goal calculation based on user activity le
 
 Cloud Integration: Secure authentication and real-time data sync using Google Firebase.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/screen_01.jpeg" width="200" alt="Screen 1" />
+  <img src="screenshots/screen_02.jpeg" width="200" alt="Screen 2" />
+  <img src="screenshots/screen_03.jpeg" width="200" alt="Screen 3" />
+  <img src="screenshots/screen_04.jpeg" width="200" alt="Screen 4" />
+</p>
+<p align="center">
+  <img src="screenshots/screen_05.jpeg" width="200" alt="Screen 5" />
+  <img src="screenshots/screen_06.jpeg" width="200" alt="Screen 6" />
+  <img src="screenshots/screen_07.jpeg" width="200" alt="Screen 7" />
+  <img src="screenshots/screen_08.jpeg" width="200" alt="Screen 8" />
+</p>
+<p align="center">
+  <img src="screenshots/screen_09.jpeg" width="200" alt="Screen 9" />
+  <img src="screenshots/screen_10.jpeg" width="200" alt="Screen 10" />
+  <img src="screenshots/screen_11.jpeg" width="200" alt="Screen 11" />
+  <img src="screenshots/screen_12.jpeg" width="200" alt="Screen 12" />
+</p>
+<p align="center">
+  <img src="screenshots/screen_13.jpeg" width="200" alt="Screen 13" />
+  <img src="screenshots/screen_14.jpeg" width="200" alt="Screen 14" />
+  <img src="screenshots/screen_15.jpeg" width="200" alt="Screen 15" />
+  <img src="screenshots/screen_16.jpeg" width="200" alt="Screen 16" />
+</p>
+
 Tech Stack
 Frontend: Flutter (Dart)
 
